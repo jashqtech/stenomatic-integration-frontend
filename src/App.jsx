@@ -77,7 +77,8 @@ function App() {
 
   const connectWebSocket = useCallback(() => {
     try {
-      const socket = new WebSocket("ws://localhost:3001");
+      // const socket = new WebSocket("ws://localhost:3001");
+      const socket = new WebSocket("wss://stenomatic-integration-backend.onrender.com");
       wsRef.current = socket;
 
       socket.onopen = () => {
